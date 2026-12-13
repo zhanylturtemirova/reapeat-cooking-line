@@ -1,0 +1,33 @@
+Assistant: Let's make Tomato garlic toast. There are 5 steps. Step 1 of 5. Dice the tomatoes and put them in a bowl. Tear in the basil leaves and add a pinch of salt. Say next, back or repeat, or ask how much of an ingredient you need.
+You: how much garlic?
+Assistant: The recipe lists garlic: 1 clove.
+You: how much salt
+Assistant: The recipe lists salt: a pinch.
+You: how much oil
+Assistant: Do you mean olive oil or chilli oil?
+You: next
+Assistant: Step 2 of 5. Peel the garlic clove and cut it in half.
+You: next
+Assistant: Step 3 of 5. Brush both sides of the bread with the olive oil and toast it in a hot pan for two minutes per side, until golden.
+You: back
+Assistant: Step 2 of 5. Peel the garlic clove and cut it in half.
+You: repeat
+Assistant: Step 2 of 5. Peel the garlic clove and cut it in half.
+You: how much olive oil, next
+Assistant: The recipe lists olive oil: 2 tablespoons.
+You: what is the weather
+Assistant: Sorry, I can only help with this recipe. Say next, back or repeat, or ask how much of an ingredient you need.
+You: stop
+Assistant: Okay, I'll stay quiet. Say repeat when you want to hear the step again.
+You: repeat
+Assistant: Step 2 of 5. Peel the garlic clove and cut it in half.
+You: next
+Assistant: Step 3 of 5. Brush both sides of the bread with the olive oil and toast it in a hot pan for two minutes per side, until golden.
+You: next
+Assistant: Step 4 of 5. Rub the cut side of the garlic over the warm toast.
+You: next
+Assistant: Step 5 of 5. Spoon the tomatoes onto the toast. Add chilli oil if you like, and serve right away.
+You: next
+Assistant: That was the last step. Enjoy your Tomato garlic toast! Say repeat to hear it again, or goodbye to finish.
+You: goodbye
+Assistant: Goodbye, happy cooking!

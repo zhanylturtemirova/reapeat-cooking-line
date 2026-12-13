@@ -1,0 +1,13 @@
+Assistant: Let's make Tomato garlic toast. There are 5 steps. Step 1 of 5. Dice the tomatoes and put them in a bowl. Tear in the basil leaves and add a pinch of salt. Say next, back or repeat, or ask how much of an ingredient you need.
+You: next
+Assistant: Step 2 of 5. Peel the garlic clove and cut it in half.
+You: how much garlic?
+Assistant: The recipe lists garlic: 1 clove.
+You: repeat
+Assistant: Step 2 of 5. Peel the garlic clove and cut it in half.
+You: blorp frobnicate
+Assistant: Sorry, I can only help with this recipe. Say next, back or repeat, or ask how much of an ingredient you need.
+You: goodbye
+Assistant: Goodbye, happy cooking!
+
+Scenario passed.
