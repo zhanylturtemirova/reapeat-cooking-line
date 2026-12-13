@@ -1,6 +1,19 @@
 # ReapEat Cooking Line
 
-A voice assistant that guides a home cook through one recipe, answers ingredient quantity questions, and remembers the current step. This repository starts the separate Twilio Voice AI Hackathon work on 2026-12-10. It currently contains the project scope and provenance.
+A hands-free cooking assistant for the Twilio Voice AI Hackathon. It guides a home cook through one recipe, answers ingredient quantity questions, and remembers the current step. The standalone prototype and its original demo recipe live in this repository.
+
+## Run locally
+
+Use Node.js 22.18 or newer.
+
+```sh
+npm ci
+npm run typecheck
+npm test
+npm run cli
+```
+
+In the CLI, try `next`, `how much garlic?`, `repeat`, and `goodbye`. On macOS, `npm run cli -- --say` adds spoken replies. Run `npm run demo:relay` to replay the same conversation over a local WebSocket. The replay uses simulated Conversation Relay messages.
 
 ## Prior work and new work
 
@@ -8,11 +21,12 @@ The existing ReapEat iOS app already has inventory, recipe matching, saved recip
 
 The hackathon scope is a new dialogue engine, an original one-recipe demo, and a live Twilio phone adapter. The local dialogue prototype is the first milestone. A working phone call is a separate submission milestone. The App Store app can later reuse the dialogue logic without Twilio.
 
-## Milestones
+## Hackathon submission status
 
-1. Build the dialogue prototype described in [KIRO-TASK.md](KIRO-TASK.md).
-2. Verify trial restrictions, promo credit, costs and the external caller path.
-3. Build and verify the Twilio adapter if those checks pass.
-4. Document setup, demo and testing access for judges. Keep all required contest components reproducible from this repository and documented public dependencies.
+- **Ready locally:** TypeScript dialogue engine, CLI, single original recipe, localhost Relay adapter, and automated tests. See [integration notes and demo script](docs/INTEGRATION-AND-DEMO.md).
+- **Before publishing a live demo:** complete the [Twilio call plan](docs/TWILIO-SPIKE-PLAN.md), including request signature verification before exposing the adapter, and verify an interactive external call to the actual hosted agent.
+- **For judging:** add the tested phone number or outbound call instructions, the public YouTube demo link (under three minutes), and an English project description to Devpost. Keep access available through judging. Update this README with the tested setup and expected conversation once the live call works.
+
+This repository is licensed under [MIT](LICENSE). Keep Twilio credentials and real call logs outside the repository.
 
 Official rules: https://twilio.devpost.com/rules
